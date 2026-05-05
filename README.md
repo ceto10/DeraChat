@@ -293,3 +293,4 @@ Browser (React + Vite)
 **Final Year Major Project — B.Tech CSE 2026**
 
 Built with the MERN Stack + Socket.io WebSocket technology.
+# DeraChat
